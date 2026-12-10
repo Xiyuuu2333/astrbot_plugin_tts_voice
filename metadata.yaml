@@ -1,9 +1,9 @@
-name: astrbot_plugin_qwen_tts_voice
-display_name: Qwen-TTS 双模式智能语音
-desc: 基于阿里云百炼 qwen-audio-3.1-tts-flash（DashScope SpeechSynthesizer）的 AstrBot 双模式语音插件：支持自定义语速（如 1.1x），同时具备「AI 主动/用户点名必发语音」与「日常短句低概率随机发语音」双触发机制。
-version: 1.0.0
+name: astrbot_plugin_tts_voice
+display_name: 双后端智能语音插件 (Dual-Backend TTS Voice)
+desc: 支持 MiniMax T2A v2 (speech-2.8-hd) 与阿里云百炼 DashScope 双后端 TTS 语音合成；支持用户点名必发语音、日常短句随机语音、LLM 主动语音工具、/说 指令直出试听，以及自动清洗内部 XML/表情标签。
+version: 2.0.0
 author: Xiyuuu2333
-repo: https://github.com/Xiyuuu2333/astrbot_plugin_qwen_tts_voice
+repo: https://github.com/Xiyuuu2333/astrbot_plugin_tts_voice
 support_platforms:
   - aiocqhttp
   - qq_official
