@@ -1,24 +1,41 @@
 {
   "enabled": {
-    "description": "启用机器人语音回复",
+    "description": "启用夕小语语音回复",
     "type": "bool",
     "default": true
   },
-  "model": {
-    "description": "百炼 TTS 模型名",
+  "tts_backend": {
+    "description": "语音合成后端（minimax / dashscope）",
     "type": "string",
-    "default": "qwen-audio-3.1-tts-flash"
+    "default": "minimax",
+    "hint": "minimax 使用 MiniMax T2A v2（支持 speech-2.8-hd）；dashscope 使用阿里云百炼语音。"
+  },
+  "minimax_api_key": {
+    "description": "MiniMax API Key",
+    "type": "string",
+    "default": "",
+    "hint": "MiniMax M Plan / 开放平台 API Key（MiniMax M Plan / Open Platform API Key）"
+  },
+  "minimax_api_base": {
+    "description": "MiniMax T2A v2 接口地址",
+    "type": "string",
+    "default": "https://api.minimaxi.com/v1/t2a_v2"
+  },
+  "model": {
+    "description": "TTS 模型名",
+    "type": "string",
+    "default": "speech-2.8-hd"
   },
   "voice": {
     "description": "音色 ID",
     "type": "string",
-    "default": "anxiaolan_v3.1"
+    "default": "Chinese_sweet_girl_nv1"
   },
   "speech_rate": {
     "description": "语速倍率（0.5 ~ 2.0）",
     "type": "float",
-    "default": 1.1,
-    "hint": "推荐 1.1 倍速，自然灵动不拖沓"
+    "default": 1.0,
+    "hint": "MiniMax 推荐 1.0，百炼推荐 1.1"
   },
   "qwen_provider_source_id": {
     "description": "复用 AstrBot 的百炼源 ID",
